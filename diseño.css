@@ -1,0 +1,117 @@
+/* Estilos Base y Reset */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Encabezado */
+header {
+    background: #1a1a1a;
+    color: #ffcc00;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* Estructura Principal */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.carac {
+    padding: 20px 0;
+}
+
+.separador {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 40px 0;
+}
+
+/* Lista de Ventajas */
+.ventajas ul {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+.aclaracion {
+    font-style: italic;
+    color: #666;
+}
+
+/* Sección de Precios (Tarjetas ordenadas) */
+.precios-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.precio-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+}
+
+.tipo-pase {
+    font-weight: bold;
+    margin: 0;
+    color: #555;
+}
+
+.precio-card strong {
+    display: block;
+    font-size: 1.8rem;
+    color: #1a1a1a;
+    margin: 15px 0;
+}
+
+.detalle-pase {
+    margin: 0;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+
+
+/* Sección de Contacto */
+.contacto-seccion {
+    background: #fff;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.imagen-qr {
+    max-width: 150px;
+    display: block;
+    margin-top: 15px;
+}
